@@ -94,6 +94,20 @@ py -m venv .venv
 .\.venv\Scripts\python.exe -m pytest -v
 ```
 
+## Step-by-step program demonstration
+
+1. Select 1 to view current availability (20 spaces if no saved state).
+2. Select 2 and enter a plate such as ABC123. Space 1 is assigned if free.
+3. Select 4 to see the active ticket.
+4. Select 1 again to see the updated number of available spaces.
+5. Select 3 and enter ABC123 to check out the vehicle and display the fee.
+6. Select 5 to generate the forecast and save the occupancy chart to data/.
+   With the supplied data, the busiest hour is 12:00–12:59, at approximately
+   17.7 occupied spaces (88.6%).
+7. Select 6 to record current occupancy for the current hour. This modifies
+   the CSV, so keep a copy of the original demo data if necessary.
+8. Select 7 to exit.
+
 ## Assignment requirements — Part 1
 
 | Requirement                            | Implementation                                                                                                                               |
