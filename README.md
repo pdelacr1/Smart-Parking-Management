@@ -138,4 +138,4 @@ Five of the optional components are included; the minimum is four.
 
 Paul DelaCruz, pdelacr1@stevens.edu, 20002342
 
-GitHub repository: [Insert actual repository URL]
+GitHub repository: https://github.com/pdelacr1/Smart-Parking-Management
